@@ -4,7 +4,7 @@ namespace bdtest.a
 pub struct Item {
     id: u64
     name: str
-    /// Free-form classification (new in 0.2.0).
+    /// Free-form classification label (new in 0.2.0), e.g. "blue".
     tag: str
 }
 
