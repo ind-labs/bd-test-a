@@ -4,10 +4,12 @@ namespace bdtest.a
 pub struct Item {
     id: u64
     name: str
+    /// Free-form classification (new in 0.2.0).
+    tag: str
 }
 
-pub fn make(id: u64, name: str) -> Item {
-    Item { id, name: name.clone() }
+pub fn make(id: u64, name: str, tag: str) -> Item {
+    Item { id, name: name.clone(), tag: tag.clone() }
 }
 
 /// Formats an item as "#<id> <name>", e.g. "#7 x".
