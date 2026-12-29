@@ -1,0 +1,5 @@
+namespace bdtest.a
+
+test "describe formats id and name" {
+    assert describe(make(7, "x")) == "#7 x"
+}

@@ -1,0 +1,16 @@
+namespace bdtest.a
+
+/// A catalog item: the shared interface the rest of the graph builds on.
+pub struct Item {
+    id: u64
+    name: str
+}
+
+pub fn make(id: u64, name: str) -> Item {
+    Item { id, name: name.clone() }
+}
+
+/// "#<id> <name>"
+pub fn describe(i: Item) -> str {
+    "#${i.id} ${i.name}"
+}
