@@ -1,11 +1,11 @@
 namespace bdtest.a
 
-test "describe formats id and name" {
-    assert describe(make(7, "x", "t")) == "#7 x"
+test "format writes id and name" {
+    assert format(make(7, "x", "t")) == "#7 x"
 }
 
-test "describe keeps the name verbatim" {
-    assert describe(make(1, "two words", "t")) == "#1 two words"
+test "format keeps the name verbatim" {
+    assert format(make(1, "two words", "t")) == "#1 two words"
 }
 
 test "make keeps the tag" {

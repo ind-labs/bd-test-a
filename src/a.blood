@@ -13,6 +13,6 @@ pub fn make(id: u64, name: str, tag: str) -> Item {
 }
 
 /// Formats an item as "#<id> <name>", e.g. "#7 x".
-pub fn describe(i: Item) -> str {
+pub fn format(i: Item) -> str {
     "#${i.id} ${i.name}"
 }
