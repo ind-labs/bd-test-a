@@ -3,20 +3,20 @@ Lock {
     LockedDep {
       name: "drip"
       url: "https://github.com/ind-labs/blood-drip.git"
-      version: "0.5.0"
-      ref: "refs/tags/v0.5.0"
-      commit: "4656c4a675ab08b58f2715124a33cf5d654bb98d"
-      hash: "blake3:f6fde34b6dc59917af389216388d8996c1d469b389a63a394656bb46fbb3bbb7"
+      version: "0.7.0"
+      ref: "refs/tags/v0.7.0"
+      commit: "727665940ca35831d414fbe8e26ceb88a8e6b1d4"
+      hash: "blake3:4c818e8340d885319233c2f86bb16972eaf03d2285ddf6bd29f2e7cad864e2b2"
       path: "pkg/drip"
       caps: [.Env, .Fs, .Process, .Scheduler, .Stdio]
     }
     LockedDep {
       name: "drip.github"
       url: "https://github.com/ind-labs/blood-drip.git"
-      version: "0.5.0"
-      ref: "refs/tags/v0.5.0"
-      commit: "4656c4a675ab08b58f2715124a33cf5d654bb98d"
-      hash: "blake3:711cb466b2e8b91fa65b05e8a7e4af5f07989a045e17f5029c9e2f5eb3ba377f"
+      version: "0.7.0"
+      ref: "refs/tags/v0.7.0"
+      commit: "727665940ca35831d414fbe8e26ceb88a8e6b1d4"
+      hash: "blake3:e2cc6ca74b978a3e93d749965607a3003e6ef116e4710c36e943c9a27f915d1d"
       path: "pkg/drip-github"
       deps: ["drip", "http"]
       caps: [.Clock, .Env, .Fs, .Net, .Process, .Random, .Scheduler, .Stdio]
